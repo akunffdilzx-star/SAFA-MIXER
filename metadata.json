@@ -1,0 +1,6 @@
+{
+  "name": "Safa Pro Mixer",
+  "description": "Pro studio multi-channel audio mixer in cobalt blue with real-time DSP, 31-band graphic EQ, expandable virtual rack, interactive patch bay, and RTA spectrum analyzer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

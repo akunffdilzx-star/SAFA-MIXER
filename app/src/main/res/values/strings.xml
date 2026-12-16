@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Safa Pro Mixer</string>
+    <string name="brand_zq">SAFA</string>
+    <string name="brand_audio_mixer">PRO MIXER</string>
+    <string name="brand_tagline">COBALT DSP • STUDIO CONSOLE</string>
+
+    <string name="nav_mixer">MIXER</string>
+    <string name="nav_playback">PLAYBACK</string>
+    <string name="nav_rear_panel">PANEL BELAKANG</string>
+    <string name="nav_settings">SETTINGS</string>
+    <string name="nav_info">INFO</string>
+
+    <string name="btn_back">KEMBALI</string>
+    <string name="btn_flip_front">FLIP ⇄ DEPAN</string>
+    <string name="btn_library">LIBRARY</string>
+    <string name="btn_load">LOAD</string>
+    <string name="btn_mute">MUTE</string>
+    <string name="btn_solo">SOLO</string>
+    <string name="btn_restart_engine">RESTART ENGINE</string>
+    <string name="btn_exit_confirm_title">Keluar dari Safa Pro Mixer?</string>
+    <string name="btn_exit_confirm_body">Audio engine akan berhenti saat aplikasi ditutup.</string>
+</resources>

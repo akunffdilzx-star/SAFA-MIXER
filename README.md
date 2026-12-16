@@ -1,11 +1,12 @@
-<div align="center">
+# Safa Pro Mixer
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+[![.github/workflows/build-apk.yml](https://github.com/akunffdilzx-star/Safa-pro-m/actions/workflows/build-apk.yml/badge.svg)](https://github.com/akunffdilzx-star/Safa-pro-m/actions/workflows/build-apk.yml)
 
-  <h1>Built with AI Studio</h2>
+Aplikasi mixer audio Android berbasis Jetpack Compose & DSP engine dengan konsol 2-channel, playback deck, 31-band graphic equalizer, rack outboard modular, patch bay kabel interaktif, pemutaran latar belakang, serta backup & restore pengaturan JSON.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Cara Build & Download APK di GitHub
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+1. Buka tab **Actions** pada repository GitHub ini dan pilih workflow **Build Safa Pro Mixer APK**.
+2. Setiap `push` ke repository otomatis membangun APK (atau klik **Run workflow** untuk menjalankan build secara manual).
+3. Setelah status build hijau, buka run terbaru lalu unduh file **`SafaProMixer-debug-apk`** pada bagian **Artifacts** di halaman bawah.
+4. *(Opsional)* Untuk menghasilkan **Release APK** bertanda tangan, tambahkan GitHub Repository Secrets: `KEYSTORE_BASE64`, `STORE_PASSWORD`, dan `KEY_PASSWORD`.
